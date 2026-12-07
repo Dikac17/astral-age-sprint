@@ -1,0 +1,6 @@
+node_modules/
+video-silent.mp4
+audio.wav
+still-*.png
+*.log
+.DS_Store
